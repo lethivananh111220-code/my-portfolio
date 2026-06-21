@@ -1,0 +1,179 @@
+<script>
+    const galleryData = [
+  {
+    folderName: "Israel",
+    images: [
+      { file: "20221005_133551.jpg", caption: "Enter caption for 20221005_133551.jpg here" },
+      { file: "20221005_194543.jpg", caption: "Enter caption for 20221005_194543.jpg here" },
+      { file: "IMG_1666212353682_1666213683961.jpg", caption: "Enter caption for IMG_1666212353682_1666213683961.jpg here" },
+      { file: "IMG_20220919_225346.jpg", caption: "Enter caption for IMG_20220919_225346.jpg here" },
+      { file: "IMG_20220921_172618.jpg", caption: "Enter caption for IMG_20220921_172618.jpg here" },
+      { file: "IMG_20221005_165038.jpg", caption: "Enter caption for IMG_20221005_165038.jpg here" },
+      { file: "IMG_20221005_214132.jpg", caption: "Enter caption for IMG_20221005_214132.jpg here" },
+      { file: "IMG_20221006_054302.jpg", caption: "Enter caption for IMG_20221006_054302.jpg here" },
+      { file: "IMG_20221019_201457.jpg", caption: "Enter caption for IMG_20221019_201457.jpg here" },
+      { file: "IMG_20221104_051657.jpg", caption: "Enter caption for IMG_20221104_051657.jpg here" },
+      { file: "IMG_20221118_161417.jpg", caption: "Enter caption for IMG_20221118_161417.jpg here" },
+      { file: "IMG_20221210_045721.jpg", caption: "Enter caption for IMG_20221210_045721.jpg here" },
+      { file: "IMG_20230104_223748.jpg", caption: "Enter caption for IMG_20230104_223748.jpg here" },
+      { file: "IMG_20230122_194455.jpg", caption: "Enter caption for IMG_20230122_194455.jpg here" },
+      { file: "IMG_20230124_062656.jpg", caption: "Enter caption for IMG_20230124_062656.jpg here" },
+      { file: "IMG_20230124_111850.jpg", caption: "Enter caption for IMG_20230124_111850.jpg here" },
+      { file: "IMG_20230124_111919.jpg", caption: "Enter caption for IMG_20230124_111919.jpg here" },
+      { file: "IMG_20230128_182803.jpg", caption: "Enter caption for IMG_20230128_182803.jpg here" },
+      { file: "IMG_20230317_145042.jpg", caption: "Enter caption for IMG_20230317_145042.jpg here" },
+      { file: "IMG_20230318_084942.jpg", caption: "Enter caption for IMG_20230318_084942.jpg here" },
+      { file: "IMG_20230402_065346.jpg", caption: "Enter caption for IMG_20230402_065346.jpg here" },
+      { file: "IMG_20230429_111016.jpg", caption: "Enter caption for IMG_20230429_111016.jpg here" },
+      { file: "IMG_20230430_064218.jpg", caption: "Enter caption for IMG_20230430_064218.jpg here" },
+      { file: "IMG_20230503_144139.jpg", caption: "Enter caption for IMG_20230503_144139.jpg here" },
+      { file: "IMG_20230515_053351.jpg", caption: "Enter caption for IMG_20230515_053351.jpg here" },
+      { file: "IMG_20230520_141457.jpg", caption: "Enter caption for IMG_20230520_141457.jpg here" },
+      { file: "IMG_20230822_053433.jpg", caption: "Enter caption for IMG_20230822_053433.jpg here" },
+      { file: "IMG_20230823_045845.jpg", caption: "Enter caption for IMG_20230823_045845.jpg here" },
+      { file: "received_1082806149088111.jpeg", caption: "Enter caption for received_1082806149088111.jpeg here" },
+      { file: "received_1171255910264062.jpeg", caption: "Enter caption for received_1171255910264062.jpeg here" },
+      { file: "received_1412032589617631.jpeg", caption: "Enter caption for received_1412032589617631.jpeg here" },
+      { file: "received_221353154082978.jpeg", caption: "Enter caption for received_221353154082978.jpeg here" },
+      { file: "received_3388221758124581.jpeg", caption: "Enter caption for received_3388221758124581.jpeg here" },
+      { file: "received_534894348468298.jpeg", caption: "Enter caption for received_534894348468298.jpeg here" },
+      { file: "received_939847200499865.jpeg", caption: "Enter caption for received_939847200499865.jpeg here" },
+      { file: "received_988781685811421.jpeg", caption: "Enter caption for received_988781685811421.jpeg here" },
+    ]
+  },
+  {
+    folderName: "2021-2022 Mantra Kombucha & Competitions",
+    images: [
+      { file: "IMG_20221231_175859.jpg", caption: "Enter caption for IMG_20221231_175859.jpg here" },
+      { file: "IMG_20221231_180001.jpg", caption: "Enter caption for IMG_20221231_180001.jpg here" },
+      { file: "IMG_20221231_180100.jpg", caption: "Enter caption for IMG_20221231_180100.jpg here" },
+    ]
+  },
+  {
+    folderName: "Mentoring",
+    images: [
+      { file: "1 nam cùng Mentoring mùa 3 #Mentoring_mùa_3.mp4", caption: "Enter caption for 1 nam cùng Mentoring mùa 3 #Mentoring_mùa_3.mp4 here" },
+      { file: "20220831_095847.mp4", caption: "Enter caption for 20220831_095847.mp4 here" },
+      { file: "20220923_224038.jpg", caption: "Enter caption for 20220923_224038.jpg here" },
+      { file: "20220923_224713.jpg", caption: "Enter caption for 20220923_224713.jpg here" },
+      { file: "20231126_144020.jpg", caption: "Enter caption for 20231126_144020.jpg here" },
+      { file: "20250109_105829.jpg", caption: "Enter caption for 20250109_105829.jpg here" },
+      { file: "DSC02085.jpeg", caption: "Enter caption for DSC02085.jpeg here" },
+      { file: "DSC02207.jpeg", caption: "Enter caption for DSC02207.jpeg here" },
+      { file: "F622273A-87E7-4E6D-B61C-3701CF6005AF.jpg", caption: "Enter caption for F622273A-87E7-4E6D-B61C-3701CF6005AF.jpg here" },
+      { file: "IMG_20220528_124432.jpg", caption: "Enter caption for IMG_20220528_124432.jpg here" },
+      { file: "IMG_20220528_214900.jpg", caption: "Enter caption for IMG_20220528_214900.jpg here" },
+      { file: "IMG_20220529_152435.jpg", caption: "Enter caption for IMG_20220529_152435.jpg here" },
+      { file: "IMG_20220529_192140.jpg", caption: "Enter caption for IMG_20220529_192140.jpg here" },
+      { file: "IMG_20220529_220112.jpg", caption: "Enter caption for IMG_20220529_220112.jpg here" },
+      { file: "IMG_20220805_185701.jpg", caption: "Enter caption for IMG_20220805_185701.jpg here" },
+      { file: "IMG_20220911_075041.jpg", caption: "Enter caption for IMG_20220911_075041.jpg here" },
+      { file: "IMG_20221001_102752.jpg", caption: "Enter caption for IMG_20221001_102752.jpg here" },
+      { file: "IMG_20241117_111510.jpg", caption: "Enter caption for IMG_20241117_111510.jpg here" },
+      { file: "IMG_20250315_152802.jpg", caption: "Enter caption for IMG_20250315_152802.jpg here" },
+      { file: "received_1482791778813233.jpeg", caption: "Enter caption for received_1482791778813233.jpeg here" },
+      { file: "received_3400671633518024.jpeg", caption: "Enter caption for received_3400671633518024.jpeg here" },
+      { file: "received_639738357821703.jpeg", caption: "Enter caption for received_639738357821703.jpeg here" },
+    ]
+  },
+  {
+    folderName: "VSen Foods workshop",
+    images: [
+      { file: "20220703_170751.jpg", caption: "Enter caption for 20220703_170751.jpg here" },
+      { file: "IMG_20220630_230042.jpg", caption: "Enter caption for IMG_20220630_230042.jpg here" },
+      { file: "IMG_20220703_014440.jpg", caption: "Enter caption for IMG_20220703_014440.jpg here" },
+      { file: "IMG_20220720_123710.jpg", caption: "Enter caption for IMG_20220720_123710.jpg here" },
+      { file: "IMG_20221231_180132.jpg", caption: "Enter caption for IMG_20221231_180132.jpg here" },
+      { file: "IMG_20231203_174353.jpg", caption: "Enter caption for IMG_20231203_174353.jpg here" },
+      { file: "IMG_20231229_230339.jpg", caption: "Enter caption for IMG_20231229_230339.jpg here" },
+      { file: "IMG_20240113_130946.jpg", caption: "Enter caption for IMG_20240113_130946.jpg here" },
+      { file: "IMG_20240317_183623.jpg", caption: "Enter caption for IMG_20240317_183623.jpg here" },
+      { file: "IMG_20240326_111316.jpg", caption: "Enter caption for IMG_20240326_111316.jpg here" },
+      { file: "IMG_20240621_073215.jpg", caption: "Enter caption for IMG_20240621_073215.jpg here" },
+      { file: "IMG_UPLOAD_20220820_110435.jpg", caption: "Enter caption for IMG_UPLOAD_20220820_110435.jpg here" },
+      { file: "received_597397702114393.jpeg", caption: "Enter caption for received_597397702114393.jpeg here" },
+    ]
+  },
+  {
+    folderName: "Hobbies",
+    images: [
+      { file: "20220924_065521.jpg", caption: "Enter caption for 20220924_065521.jpg here" },
+      { file: "20240421_094552.jpg", caption: "Enter caption for 20240421_094552.jpg here" },
+      { file: "IMG_20231112_150726.jpg", caption: "Enter caption for IMG_20231112_150726.jpg here" },
+      { file: "IMG_20231114_101607.jpg", caption: "Enter caption for IMG_20231114_101607.jpg here" },
+      { file: "IMG_20240712_081400.jpg", caption: "Enter caption for IMG_20240712_081400.jpg here" },
+    ]
+  },
+  {
+    folderName: "DHF",
+    images: [
+      { file: "IMG_0045.JPG", caption: "Enter caption for IMG_0045.JPG here" },
+      { file: "IMG_20241120_081154.jpg", caption: "Enter caption for IMG_20241120_081154.jpg here" },
+      { file: "IMG_20241203_200517.jpg", caption: "Enter caption for IMG_20241203_200517.jpg here" },
+      { file: "IMG_20250116_211743.jpg", caption: "Enter caption for IMG_20250116_211743.jpg here" },
+      { file: "IMG_20250725_131403.jpg", caption: "Enter caption for IMG_20250725_131403.jpg here" },
+      { file: "IMG_20250906_064853.jpg", caption: "Enter caption for IMG_20250906_064853.jpg here" },
+      { file: "IMG_3795.JPG", caption: "Enter caption for IMG_3795.JPG here" },
+      { file: "IMG_3846.jpg", caption: "Enter caption for IMG_3846.jpg here" },
+      { file: "IMG_3852.jpg", caption: "Enter caption for IMG_3852.jpg here" },
+      { file: "IMG_7092.jpg", caption: "Enter caption for IMG_7092.jpg here" },
+      { file: "Short-final.mp4", caption: "Enter caption for Short-final.mp4 here" },
+    ]
+  },
+];
+
+    const folderContainer = document.getElementById('folderContainer');
+    const imageModal = document.getElementById('imageModal');
+    const modalFolderName = document.getElementById('modalFolderName');
+    const modalImageContainer = document.getElementById('modalImageContainer');
+    const backToFoldersBtn = document.getElementById('backToFoldersBtn');
+
+    function initGallery() {
+        galleryData.forEach((folder, index) => {
+            const folderCard = document.createElement('div');
+            folderCard.className = 'folder-card';
+            folderCard.innerHTML = 
+                <div class="folder-icon">??</div>
+                <div class="folder-name">\</div>
+                <div class="folder-count">\ items</div>
+            ;
+            folderCard.addEventListener('click', () => openFolder(index));
+            folderContainer.appendChild(folderCard);
+        });
+    }
+
+    function openFolder(index) {
+        const folder = galleryData[index];
+        modalFolderName.textContent = folder.folderName;
+        modalImageContainer.innerHTML = '';
+        
+                folder.images.forEach(img => {
+            const item = document.createElement('div');
+            item.className = 'image-item';
+            let mediaHtml = '';
+            if (img.file.toLowerCase().endsWith('.mp4')) {
+                mediaHtml = <video src="./?nh/\/\" controls></video>;
+            } else {
+                mediaHtml = <img src="./?nh/\/\" alt="\">;
+            }
+            item.innerHTML = 
+                \
+                <div class="image-caption">\</div>
+            ;
+            modalImageContainer.appendChild(item);
+        });
+        
+        imageModal.style.display = "block";
+        document.body.style.overflow = "hidden";
+    }
+
+    function closeModal() {
+        imageModal.style.display = "none";
+        document.body.style.overflow = "auto";
+    }
+
+    backToFoldersBtn.onclick = closeModal;
+    window.onclick = function(event) { if (event.target == imageModal) closeModal(); }
+
+    document.addEventListener('DOMContentLoaded', initGallery);
+    </script>
